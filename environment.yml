@@ -1,0 +1,26 @@
+name: ai4da
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.4 # >>> For ursa cuda 12.9, COMMENT if CPU-only;
+  - numpy
+  - pandas
+  - xarray
+  - scipy
+  - h5py
+  - netcdf4
+  - zarr
+  - cfgrib
+  - matplotlib
+  - cartopy
+  - tqdm
+  - pyyaml
+  - jupyterlab
+  - notebook
+  - ipykernel
